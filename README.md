@@ -17,7 +17,7 @@ Ideal para estudos, testes de autenticação e como base para sistemas com contr
 - Spring Security
 - JWT (JSON Web Token)
 - Spring Data JPA
-- PostgreSQL 
+- H2 Database 
 - Swagger/OpenAPI (documentação)
 - Maven
 
