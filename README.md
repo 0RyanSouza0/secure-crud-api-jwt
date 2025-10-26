@@ -55,6 +55,5 @@ Ideal para estudos, testes de autenticação e como base para sistemas com contr
 - Java 17
 - Maven 3+
 
-### Rodar localmente:
-```bash
-git clone
+### Rodar:
+http://18.231.134.29:8080/swagger-ui/index.html
